@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="740" viewBox="0 0 1280 740">
+<defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1a1a1a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .actor-lbl { font-size: 13px; font-weight: 600; }
+    .uc-lbl { font-size: 12.5px; font-weight: 600; }
+    .uc-ext { font-size: 11px; fill: #333333; }
+    .edge-lbl { font-size: 11.5px; fill: #222222; }
+    .note-txt { font-size: 11px; fill: #222222; }
+    .cls-name { font-size: 13.5px; font-weight: 700; }
+    .cls-name-abs { font-size: 13.5px; font-weight: 700; font-style: italic; }
+    .cls-abs-tag { font-size: 10.5px; fill: #444444; }
+    .cls-item { font-size: 11.2px; font-family: Consolas, "Courier New", monospace; }
+    .cls-item-abs { font-size: 11.2px; font-family: Consolas, "Courier New", monospace; font-style: italic; }
+    .mult { font-size: 11.5px; font-weight: 700; fill: #111111; }
+  </style>
+</defs>
+<rect x="0" y="0" width="1280" height="740" fill="#ffffff"/>
+<rect x="225" y="28" width="1020" height="684" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text x="735.0" y="56" text-anchor="middle" class="title">Однопользовательская RPG-игра</text>
+<circle cx="95" cy="335" r="11" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="95" y1="346" x2="95" y2="377" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="76" y1="358" x2="114" y2="358" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="95" y1="377" x2="80" y2="406" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="95" y1="377" x2="110" y2="406" stroke="#1f2937" stroke-width="1.6"/>
+<text x="95" y="426" text-anchor="middle" class="actor-lbl">Игрок</text>
+<ellipse cx="445.0" cy="126.0" rx="150.0" ry="48.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="445.0" y="112" text-anchor="middle" class="uc-lbl">Исследовать локацию</text>
+<line x1="313" y1="124" x2="577" y2="124" stroke="#1d4ed8" stroke-width="1"/>
+<text x="445.0" y="142" text-anchor="middle" class="uc-ext" style="font-style:italic;">extension points:</text>
+<text x="445.0" y="157" text-anchor="middle" class="uc-ext" style="">осмотр местности</text>
+<ellipse cx="445.0" cy="272.0" rx="150.0" ry="48.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="445.0" y="258" text-anchor="middle" class="uc-lbl">Провести бой с врагом</text>
+<line x1="313" y1="270" x2="577" y2="270" stroke="#1d4ed8" stroke-width="1"/>
+<text x="445.0" y="288" text-anchor="middle" class="uc-ext" style="font-style:italic;">extension points:</text>
+<text x="445.0" y="303" text-anchor="middle" class="uc-ext" style="">ход в бою</text>
+<ellipse cx="445.0" cy="402.0" rx="150.0" ry="37.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="445.0" y="406.0" text-anchor="middle" class="uc-lbl">Сразиться с боссом локации</text>
+<ellipse cx="445.0" cy="520.0" rx="155.0" ry="38.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="445.0" y="524.0" text-anchor="middle" class="uc-lbl">Управлять инвентарём и экипировкой</text>
+<ellipse cx="445.0" cy="635.0" rx="150.0" ry="37.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="445.0" y="639.0" text-anchor="middle" class="uc-lbl">Перейти на следующую локацию</text>
+<ellipse cx="1020.0" cy="126.0" rx="140.0" ry="37.0" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="1020.0" y="130.0" text-anchor="middle" class="uc-lbl">Подобрать найденный предмет</text>
+<ellipse cx="1020.0" cy="272.0" rx="140.0" ry="37.0" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="1020.0" y="276.0" text-anchor="middle" class="uc-lbl">Применить зелье в бою</text>
+<ellipse cx="1020.0" cy="429.0" rx="140.0" ry="37.0" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<text x="1020.0" y="433.0" text-anchor="middle" class="uc-lbl">Начислить опыт герою</text>
+<line x1="118.0" y1="365" x2="295" y2="126.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="118.0" y1="365" x2="295" y2="272.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="118.0" y1="365" x2="295" y2="402.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="118.0" y1="365" x2="290" y2="520.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="118.0" y1="365" x2="295" y2="635.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="582" y1="294" x2="894" y2="412" stroke="#15803d" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="884.0,412.9 894.0,412.0 887.1,404.7" fill="none" stroke="#15803d" stroke-width="1.5"/>
+<rect x="701.2" y="335.0" width="67.6" height="18.0" fill="#ffffff" rx="2"/>
+<text x="735.0" y="348.0" text-anchor="middle" class="edge-lbl">«include»</text>
+<line x1="594" y1="405" x2="880" y2="429" stroke="#15803d" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="870.7,432.6 880.0,429.0 871.4,423.9" fill="none" stroke="#15803d" stroke-width="1.5"/>
+<rect x="701.2" y="425.0" width="67.6" height="18.0" fill="#ffffff" rx="2"/>
+<text x="735.0" y="438.0" text-anchor="middle" class="edge-lbl">«include»</text>
+<line x1="880" y1="126" x2="595" y2="126" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="604.0,121.7 595.0,126.0 604.0,130.3" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="707.4" y="101.0" width="61.2" height="18.0" fill="#ffffff" rx="2"/>
+<text x="738.0" y="114.0" text-anchor="middle" class="edge-lbl">«extend»</text>
+<polygon points="640,160 958,160 970,172 970,206 640,206" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+<polyline points="958,160 958,172 970,172" fill="none" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="179.0" class="note-txt">condition: {найден предмет и есть место в инвентаре}</text>
+<text x="650" y="194.0" class="note-txt">extension point: осмотр местности</text>
+<line x1="755" y1="160" x2="755" y2="126" stroke="#b45309" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="880" y1="272" x2="595" y2="272" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="604.0,267.7 595.0,272.0 604.0,276.3" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="707.4" y="247.0" width="61.2" height="18.0" fill="#ffffff" rx="2"/>
+<text x="738.0" y="260.0" text-anchor="middle" class="edge-lbl">«extend»</text>
+<polygon points="835,318 1168,318 1180,330 1180,364 835,364" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+<polyline points="1168,318 1168,330 1180,330" fill="none" stroke="#b45309" stroke-width="1.2"/>
+<text x="845" y="337.0" class="note-txt">condition: {герой лечится и есть зелье в инвентаре}</text>
+<text x="845" y="352.0" class="note-txt">extension point: ход в бою</text>
+<line x1="870" y1="318" x2="770" y2="272" stroke="#b45309" stroke-width="1.1" stroke-dasharray="4 4"/>
+<polygon points="20,485 193,485 205,497 205,547 20,547" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+<polyline points="193,485 193,497 205,497" fill="none" stroke="#b45309" stroke-width="1.2"/>
+<text x="30" y="504.5" class="note-txt">Однопользовательская игра:</text>
+<text x="30" y="519.5" class="note-txt">враги, боссы и предметы —</text>
+<text x="30" y="534.5" class="note-txt">классы внутри системы</text>
+<line x1="95" y1="485" x2="95" y2="430" stroke="#b45309" stroke-width="1.1" stroke-dasharray="4 4"/>
+</svg>

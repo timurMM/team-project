@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Antigravity UML Generator" version="24.7.17">
+  <diagram id="diagram-1" name="Page-1">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="740" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" value="Однопользовательская RPG-игра" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1f2937;strokeWidth=2;verticalAlign=top;fontSize=16;fontStyle=1;spacingTop=10;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="225" y="28" width="1020" height="684" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_player" value="Игрок" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#f3f4f6;strokeColor=#1f2937;strokeWidth=1.6;fontSize=13;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="72" y="322" width="46" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_explore" value="&lt;b&gt;Исследовать локацию&lt;/b&gt;&lt;hr size='1' noshade style='margin:5px 0;border-color:#1d4ed8;'/&gt;extension points:&lt;br/&gt;осмотр местности" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="295" y="78" width="300" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_combat" value="&lt;b&gt;Провести бой с врагом&lt;/b&gt;&lt;hr size='1' noshade style='margin:5px 0;border-color:#1d4ed8;'/&gt;extension points:&lt;br/&gt;ход в бою" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="295" y="224" width="300" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_boss" value="Сразиться с боссом локации" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="295" y="365" width="300" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_inventory" value="Управлять инвентарём и экипировкой" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="290" y="482" width="310" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_next_loc" value="Перейти на следующую локацию" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="295" y="598" width="300" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_pickup" value="Подобрать найденный предмет" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#b91c1c;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="880" y="89" width="280" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_potion" value="Применить зелье в бою" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#b91c1c;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="880" y="235" width="280" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_xp" value="Начислить опыт герою" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#15803d;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="880" y="392" width="280" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_1" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_player" target="uc_explore">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_2" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_player" target="uc_combat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_3" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_player" target="uc_boss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_4" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_player" target="uc_inventory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_5" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_player" target="uc_next_loc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_1" value="«include»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#15803d;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_combat" target="uc_xp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_2" value="«include»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#15803d;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_boss" target="uc_xp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_1" value="«extend»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#b91c1c;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_pickup" target="uc_explore">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_ext1" value="condition: {найден предмет и есть место в инвентаре}&lt;br/&gt;extension point: осмотр местности" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="640" y="160" width="330" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="note_link_1" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.1;exitX=0.35;exitY=0.0;exitDx=0;exitDy=0;" edge="1" parent="1" source="note_ext1" target="ext_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_2" value="«extend»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#b91c1c;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_potion" target="uc_combat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_ext2" value="condition: {герой лечится и есть зелье в инвентаре}&lt;br/&gt;extension point: ход в бою" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="835" y="318" width="345" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="note_link_2" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.1;exitX=0.1;exitY=0.0;exitDx=0;exitDy=0;" edge="1" parent="1" source="note_ext2" target="ext_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_actor" value="Однопользовательская игра:&lt;br/&gt;враги, боссы и предметы —&lt;br/&gt;классы внутри системы" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="20" y="485" width="185" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="note_link_actor" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.1;" edge="1" parent="1" source="note_actor" target="actor_player">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
